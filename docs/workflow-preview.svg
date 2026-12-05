@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 380" width="1120" height="380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="n8n-grid-2" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#D5D9E2"/>
+    </pattern>
+    <filter id="card-shadow-2" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+    <filter id="badge-shadow-2" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrow-green-2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16A34A"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1120" height="380" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1118" height="378" rx="13" fill="url(#n8n-grid-2)"/>
+
+  <!-- Header -->
+  <text x="28" y="34" font-size="13" font-weight="600" fill="#64748B">Daily arXiv &amp; PubMed AI Research Paper RAG Digest (Apify)</text>
+  <rect x="910" y="16" width="185" height="26" rx="13" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+  <text x="1002" y="33" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6D28D9">arXiv + PubMed · RAG Ready</text>
+
+  <!-- Connection 1 -->
+  <line x1="206" y1="168" x2="344" y2="168" stroke="#16A34A" stroke-width="2.5" marker-end="url(#arrow-green-2)"/>
+  <rect x="247" y="146" width="56" height="19" rx="9.5" fill="#F8FAFC"/>
+  <text x="275" y="159" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">1 item</text>
+
+  <!-- Connection 2 -->
+  <line x1="464" y1="168" x2="602" y2="168" stroke="#16A34A" stroke-width="2.5" marker-end="url(#arrow-green-2)"/>
+  <rect x="492" y="146" width="82" height="19" rx="9.5" fill="#F8FAFC"/>
+  <text x="533" y="159" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">5 papers</text>
+
+  <!-- Connection 3 (true) -->
+  <path d="M 722 152 C 785 152, 790 124, 860 124" fill="none" stroke="#16A34A" stroke-width="2.5" marker-end="url(#arrow-green-2)"/>
+  <rect x="752" y="114" width="90" height="19" rx="9.5" fill="#F8FAFC"/>
+  <text x="797" y="127" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">true · 5 papers</text>
+
+  <!-- Connection 3 (false -> RAG chunks branch) -->
+  <line x1="722" y1="184" x2="800" y2="184" stroke="#8B5CF6" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="762" y="201" text-anchor="middle" font-size="11" fill="#6D28D9">RAG chunks</text>
+  <rect x="802" y="172" width="24" height="24" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.5"/>
+  <text x="814" y="188" text-anchor="middle" font-size="15" font-weight="600" fill="#7C3AED">+</text>
+  <text x="814" y="212" text-anchor="middle" font-size="10.5" fill="#64748B">Vector DB</text>
+
+  <!-- Connection 4 -->
+  <line x1="980" y1="124" x2="1050" y2="124" stroke="#16A34A" stroke-width="2.5"/>
+  <rect x="988" y="102" width="54" height="19" rx="9.5" fill="#F8FAFC"/>
+  <text x="1015" y="115" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">1 brief</text>
+  <rect x="1052" y="112" width="24" height="24" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="1064" y="128" text-anchor="middle" font-size="15" font-weight="600" fill="#64748B">+</text>
+  <text x="1064" y="154" text-anchor="middle" font-size="10.5" fill="#64748B">Notion / Slack</text>
+
+  <!-- NODE 1: Daily 8AM Trigger -->
+  <path d="M 74 159 L 65 170 L 71 170 L 69 178 L 79 166 L 73 166 Z" fill="#F97316"/>
+  <g filter="url(#card-shadow-2)">
+    <path d="M 128 112 L 190 112 Q 204 112 204 126 L 204 210 Q 204 224 190 224 L 128 224 A 40 56 0 0 1 128 112 Z" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5"/>
+  </g>
+  <circle cx="150" cy="168" r="20" fill="none" stroke="#334155" stroke-width="2.6"/>
+  <path d="M 150 156 L 150 168 L 159 174" fill="none" stroke="#334155" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="204" cy="168" r="5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <circle cx="188" cy="208" r="9" fill="#DCFCE7"/>
+  <path d="M 183.5 208 L 186.8 211.2 L 193 204.8" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="148" y="250" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1E293B">Daily 8AM Trigger</text>
+  <text x="148" y="268" text-anchor="middle" font-size="11.5" fill="#64748B">Schedule Trigger</text>
+
+  <!-- NODE 2: Fetch Research Papers (Apify) -->
+  <g filter="url(#card-shadow-2)">
+    <rect x="350" y="112" width="112" height="112" rx="18" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5"/>
+  </g>
+  <circle cx="406" cy="168" r="21" fill="none" stroke="#7C3AED" stroke-width="2.4"/>
+  <ellipse cx="406" cy="168" rx="10" ry="21" fill="none" stroke="#7C3AED" stroke-width="2.2"/>
+  <line x1="385" y1="168" x2="427" y2="168" stroke="#7C3AED" stroke-width="2.2"/>
+  <path d="M 389 156 Q 406 161 423 156" fill="none" stroke="#7C3AED" stroke-width="1.8"/>
+  <path d="M 389 180 Q 406 175 423 180" fill="none" stroke="#7C3AED" stroke-width="1.8"/>
+  <circle cx="350" cy="168" r="5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <circle cx="462" cy="168" r="5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <circle cx="446" cy="208" r="9" fill="#DCFCE7"/>
+  <path d="M 441.5 208 L 444.8 211.2 L 451 204.8" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="406" y="250" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1E293B">Fetch Research Papers</text>
+  <text x="406" y="268" text-anchor="middle" font-size="11.5" fill="#7C3AED" font-weight="500">(Apify arXiv + PubMed)</text>
+
+  <!-- NODE 3: Filter Paper Records -->
+  <g filter="url(#card-shadow-2)">
+    <rect x="608" y="112" width="112" height="112" rx="18" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5"/>
+  </g>
+  <path d="M 643 160 L 664 160 L 683 148 M 676 146 L 684 148 L 681 155" fill="none" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 664 160 L 664 180 L 683 180 M 677 174 L 684 180 L 677 186" fill="none" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="608" cy="168" r="5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <circle cx="720" cy="152" r="5" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
+  <circle cx="720" cy="184" r="5" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="704" cy="208" r="9" fill="#DCFCE7"/>
+  <path d="M 699.5 208 L 702.8 211.2 L 709 204.8" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="664" y="250" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1E293B">Filter Paper Records</text>
+  <text x="664" y="268" text-anchor="middle" font-size="11.5" fill="#64748B">recordType === "paper"</text>
+
+  <!-- NODE 4: Format Research Digest -->
+  <g filter="url(#card-shadow-2)">
+    <rect x="866" y="68" width="112" height="112" rx="18" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5"/>
+  </g>
+  <text x="922" y="137" text-anchor="middle" font-size="38" font-weight="600" fill="#EA580C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">{ }</text>
+  <circle cx="866" cy="124" r="5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <circle cx="978" cy="124" r="5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <circle cx="962" cy="164" r="9" fill="#DCFCE7"/>
+  <path d="M 957.5 164 L 960.8 167.2 L 967 160.8" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="922" y="206" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1E293B">Format Research Digest</text>
+  <text x="922" y="224" text-anchor="middle" font-size="11.5" fill="#64748B">Markdown + BibTeX Brief</text>
+
+  <!-- Success toast -->
+  <g filter="url(#badge-shadow-2)">
+    <rect x="780" y="316" width="314" height="40" rx="10" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.5"/>
+    <circle cx="804" cy="336" r="10" fill="#16A34A"/>
+    <path d="M 799.5 336 L 802.8 339.2 L 808.8 332.8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="824" y="341" font-size="13" font-weight="600" fill="#14532D">Full-text papers &amp; RAG chunks ready</text>
+  </g>
+</svg>
